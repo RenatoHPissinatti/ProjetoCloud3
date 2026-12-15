@@ -14,6 +14,7 @@ function validarGema(nome, cor) {
   return { valido: true };
 }
 
+
 function formatarGema(nome, cor) {
   const formatar = (texto) =>
     texto.trim().charAt(0).toUpperCase() + texto.trim().slice(1).toLowerCase();
